@@ -1,86 +1,86 @@
 {
   "backup.sh": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.407466,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647207,
     "ast_hash": "41d8e71fb890b0a4b4a6a9f2513f16a7",
     "semantic_hash": ""
   },
   "restore.sh": {
-    "mtime": 1798374309.0503297,
-    "seen": 1798374319.4074695,
+    "mtime": 1798407842.0216389,
+    "seen": 1798407851.7647252,
     "ast_hash": "8b3874725e7ee38fdae705f41a5a222a",
     "semantic_hash": ""
   },
   "autostart.sh": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.407464,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647185,
     "ast_hash": "d08ccadd5f63bce81effc73cea896987",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
-    "mtime": 1798374309.0127814,
-    "seen": 1798374319.407456,
+    "mtime": 1798407841.9967487,
+    "seen": 1798407851.7647102,
     "ast_hash": "9276b535256dc065bd7b8b84e15abd95",
     "semantic_hash": ""
   },
   "plugins/frontend-design/.claude-plugin/plugin.json": {
-    "mtime": 1798374309.0501785,
-    "seen": 1798374319.4074678,
+    "mtime": 1798407842.0215487,
+    "seen": 1798407851.7647233,
     "ast_hash": "62123db9f1cd0f22e306959416641df6",
     "semantic_hash": ""
   },
   "INSTALL.md": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.4074728,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647293,
     "ast_hash": "e01d5176b5a7004bfa62fa69c53f09a8",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.4074714,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647274,
     "ast_hash": "39fec417aaac917288df949c74d84836",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.4074764,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647352,
     "ast_hash": "ca38a09b2f89a67238bf99c68cd7b63f",
     "semantic_hash": ""
   },
   "MORNING_BRIEFING.md": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.407475,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.764732,
     "ast_hash": "728a702dee4838efe628ecc5d552848a",
     "semantic_hash": ""
   },
   ".github/workflows/auto-backup.yml": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.4074612,
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647154,
     "ast_hash": "ca12d33cc0bdbf56cf006fcb1fffb42c",
     "semantic_hash": ""
   },
   "plugins/frontend-design/README.md": {
-    "mtime": 1798374309.0501785,
-    "seen": 1798374319.4074807,
+    "mtime": 1798407842.0215487,
+    "seen": 1798407851.7647414,
     "ast_hash": "939a61f38276e277169e62203d532f99",
     "semantic_hash": ""
   },
   "plugins/frontend-design/skills/frontend-design/SKILL.md": {
-    "mtime": 1798374309.0503297,
-    "seen": 1798374319.4074821,
+    "mtime": 1798407842.0216389,
+    "seen": 1798407851.7647433,
     "ast_hash": "3c0ba7ae2705dd816282249422c768b7",
     "semantic_hash": ""
   },
   "backups/README.md": {
-    "mtime": 1798374309.0138628,
-    "seen": 1798374319.4074793,
+    "mtime": 1798407841.9975407,
+    "seen": 1798407851.7647393,
     "ast_hash": "f4d8f8fd13eb1e59e9508da648a4e630",
     "semantic_hash": ""
   },
   "backups/LAST_BACKUP.txt": {
-    "mtime": 1798374309.013497,
-    "seen": 1798374319.407478,
-    "ast_hash": "741339a37084db564c53f5b694fa21e8",
+    "mtime": 1798407841.9972103,
+    "seen": 1798407851.7647374,
+    "ast_hash": "f7b2961f3dc827799b017e538f2df2e0",
     "semantic_hash": ""
   }
 }
